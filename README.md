@@ -1,4 +1,6 @@
-# Network Guardian AI  | | |
+# Network Guardian AI
+
+| | |
 |---|---|
 | **Student** | Thanuku Samuel Gullison Kishore Patro |
 | **Registration No.** | 24BCE0867 |
