@@ -1,0 +1,31 @@
+{
+  "params": {
+    "hidden_layer_sizes": [
+      32,
+      8,
+      32
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "batch_size": 1024,
+    "learning_rate_init": 0.001,
+    "max_iter": 10,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "n_train": 300000,
+  "trained_on": "random 300,000 fit-part BENIGN rows (seed 42), 53 scaled features",
+  "score": "mean squared reconstruction error",
+  "threshold": 0.8443565977096559,
+  "calib_target": 0.00035,
+  "budget": 0.0005,
+  "r1": {
+    "eval_extra_false_alarms": 24,
+    "pass": true
+  },
+  "r2": {
+    "rf_missed": 29,
+    "ae_caught": 0
+  },
+  "r3_needs_lofo": []
+}

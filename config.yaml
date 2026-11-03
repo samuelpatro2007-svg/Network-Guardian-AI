@@ -1,0 +1,19 @@
+# Network Guardian AI - admin settings (Phase 17). Read at live_detect startup and
+# recorded in each run's runinfo_<stamp>.json. The values below are the VALIDATED ones
+# (detector threshold chosen on the validation split in Phase 6; the rest are policy
+# conventions agreed before testing, not tuned). Changing them is an admin decision
+# that invalidates comparisons with earlier runs.
+detector:
+  threshold: 0.3        # alert if p_attack >= threshold (low tier)
+  urgent: 0.5           # urgent tier if p_attack >= urgent
+capture:
+  margin_s: 2           # wall-clock age-sweep margin (L-2)
+incidents:
+  gap_s: 300            # inactivity gap that splits incidents
+  max_lateness_s: 125   # incident final when now - last_seen > gap + max lateness
+decisions:
+  n_block: 10           # inbound ports for RECOMMEND_BLOCK
+  notify_cap: 5         # notifications per window
+  notify_window_s: 60
+response:
+  block_ttl_s: 600      # pf block expiry in s (dry-run proposal AND enforcer; 1..3600)

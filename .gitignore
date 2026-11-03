@@ -1,0 +1,40 @@
+# --- data: never committed ---
+# CIC-IDS2017 (not ours to redistribute; download it, see README)
+data/raw/
+# derived dataset (~1 GB, rebuilt from data/raw with the pipeline)
+data/processed/
+# live captures: PRIVATE (real network endpoints) - flows, runinfo, live state, decisions,
+# incidents, the SQLite database, the enforcer audit log and state file, known answers
+data/live/
+*.db
+*.sqlite
+*.pcap
+*.pcapng
+*.cap
+blocks_audit.csv
+blocks_state.json
+livestate_*.json
+runinfo_*.json
+runinfo_*.json.orig
+# capture CSVs anywhere else (e.g. early prototype output in the project root)
+/*.csv
+data/**/*.csv
+# logs
+*.log
+logs/
+# environment / secrets
+.env
+.env.*
+# Python / tools / OS
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+
+# local assistant instruction stub (imports docs/DECISION_RECORD.md)
+CLAUDE.md
+

@@ -1,0 +1,22 @@
+{
+  "params": {
+    "n_estimators": 200,
+    "max_samples": 256,
+    "random_state": 42
+  },
+  "trained_on": "fit-part BENIGN rows of train.parquet (53 scaled features)",
+  "score": "-score_samples (higher = more anomalous)",
+  "threshold": 0.657097422844408,
+  "calib_target": 0.00035,
+  "budget": 0.0005,
+  "r1": {
+    "eval_rows": 82870,
+    "if_extra_false_alarms": 38,
+    "rf_false_alarms": 72,
+    "pass": true
+  },
+  "r2": {
+    "rf_missed": 29,
+    "if_caught": 0
+  }
+}
