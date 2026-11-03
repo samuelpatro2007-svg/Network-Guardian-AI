@@ -1,4 +1,12 @@
-# Network Guardian AI
+# Network Guardian AI  | | |
+|---|---|
+| **Student** | Thanuku Samuel Gullison Kishore Patro |
+| **Registration No.** | 24BCE0867 |
+| **Course** | BCSE308L / BCSE308P — Project (Fall Semester 2026-27) |
+| **Guide** | Santhi H |
+| **Project type** | Individual project — runs on **live network traffic** |
+| **Live website** | https://samuelpatro2007-svg.github.io/Network-Guardian-AI/ |
+| **Demo video** | [network_guardian_demo.mov](docs/network_guardian_demo.mov) |
 
 **Machine-learning intrusion detection and prevention on live network traffic: a Random Forest trained
 on CIC-IDS2017 scores real flows captured with Scapy, groups alerts into incidents, decides what to do,
