@@ -1,15 +1,5 @@
 # Network Guardian AI
 
-| | |
-|---|---|
-| **Student** | Thanuku Samuel Gullison Kishore Patro |
-| **Registration No.** | 24BCE0867 |
-| **Course** | BCSE308L / BCSE308P — Project (Fall Semester 2026-27) |
-| **Guide** | Santhi H |
-| **Project type** | Individual project — runs on **live network traffic** |
-| **Live website** | https://samuelpatro2007-svg.github.io/Network-Guardian-AI/ |
-| **Demo video** | [network_guardian_demo.mov](docs/network_guardian_demo.mov) |
-
 **Machine-learning intrusion detection and prevention on live network traffic: a Random Forest trained
 on CIC-IDS2017 scores real flows captured with Scapy, groups alerts into incidents, decides what to do,
 and shows it all on a live dashboard.**
@@ -20,6 +10,10 @@ and shows it all on a live dashboard.**
 ![Flask](https://img.shields.io/badge/Flask-3.1-000000?logo=flask&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Tests 22/22](https://img.shields.io/badge/tests-22%2F22%20suites-brightgreen)
+
+<p>
+<a href="https://samuelpatro2007-svg.github.io/Network-Guardian-AI/"><b>🌐 Live website</b></a> &nbsp;·&nbsp; <a href="docs/network_guardian_demo.mov"><b>🎬 Demo video</b></a> &nbsp;·&nbsp; <a href="#project-reports"><b>📄 Project reports</b></a> &nbsp;·&nbsp; <a href="#quick-start"><b>🚀 Quick start</b></a>
+</p>
 
 > **Individual project — runs on LIVE network traffic, not just an offline dataset.**
 
@@ -32,13 +26,7 @@ privacy. [Full page](docs/images/dashboard_full.png).</sub>
 
 ## Demo
 
-<!-- SHORT CLIP: on github.com, edit this README and drag the video file onto the next line. -->
-**Short clip:** _(video to be added)_
-
-**Full demo video (12 min):**
-
-<!-- FULL VIDEO: replace PASTE_YOUTUBE_URL_HERE below with the YouTube link (keep the brackets). -->
-[![Full demo video (12 min) - Network Guardian AI on live traffic](docs/images/dashboard.png)](PASTE_YOUTUBE_URL_HERE)
+🎬 **[Watch the demo video](docs/network_guardian_demo.mov)**: the detector running on live traffic while an nmap scan is launched from a host-only VM.
 
 Step-by-step script of the demonstration: [Live Demonstration (PDF)](reports/Network_Guardian_AI_Live_Demonstration.pdf).
 
@@ -251,6 +239,16 @@ Project reports: see [Project Reports](#project-reports).
 - [`docs/blocking_test.md`](docs/blocking_test.md) – enforced blocking test procedure (B-1 … B-7)
 - [`docs/port_reliance.md`](docs/port_reliance.md) – how much the model relies on the destination port
 - [`docs/performance.md`](docs/performance.md) – throughput and memory
+
+## Academic context
+
+| | |
+|---|---|
+| **Student** | Thanuku Samuel Gullison Kishore Patro |
+| **Registration No.** | 24BCE0867 |
+| **Course** | BCSE308L / BCSE308P — Project (Fall Semester 2026-27) |
+| **Guide** | Santhi H |
+| **Project type** | Individual project — runs on **live network traffic** |
 
 ## Author
 
